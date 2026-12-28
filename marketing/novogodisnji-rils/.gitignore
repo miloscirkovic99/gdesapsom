@@ -1,0 +1,8 @@
+venv/
+fonts/
+tex/
+snd/
+out/
+__pycache__/
+src/logo.json
+*.mp4
